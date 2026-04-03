@@ -1,0 +1,35 @@
+name: soil_humidity
+description: "A new Flutter project."
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  dio: ^5.7.0
+  flutter_secure_storage: ^10.0.0
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.5+1
+  flutter_dotenv: ^6.0.0
+  web_socket_channel: ^3.0.3
+  stomp_dart_client: ^3.0.1
+  esp_provisioning_ble: ^1.0.0
+  flutter_blue_plus: ^2.2.0
+  permission_handler: ^12.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
+
+
